@@ -1,3 +1,20 @@
+'''1. What is a 2D array?
+A 2D array is an array containing rows and columns.
+
+2. How do you access a row in a 2D array?
+Using arr[row_index].
+
+3. How do you access a specific element in a 2D array?
+Using arr[row_index, column_index].
+
+4. What does arr[0, 1] represent?
+It represents the element in the first row and second column.
+
+5. What is the shape of this array?
+(3, 3) — 3 rows and 3 columns.
+
+'''
+
 # Importing the NumPy library
 import numpy as np
 
