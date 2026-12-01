@@ -17,7 +17,8 @@ print("Last element:", arr[4])
 print("Third element:", arr[2])
 
 ''' 1. What is indexing in NumPy?
-Indexing is the process of accessing individual elements from an array using their index numbers.
+Indexing is the process of accessing individual elements from an array
+using their index numbers.
 
 2. Does NumPy indexing start from 0 or 1?
 NumPy indexing starts from 0.
