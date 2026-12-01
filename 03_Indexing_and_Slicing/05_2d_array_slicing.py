@@ -1,3 +1,21 @@
+'''1. What is 2D array slicing?
+It is the process of extracting specific rows and columns from a two-dimensional array.
+
+2. What does : mean in NumPy slicing?
+It selects all elements along that particular axis.
+
+3. What does arr[:, 0:2] mean?
+It selects all rows and the first two columns.
+
+4. What does arr[0:2, :] mean?
+It selects the first two rows and all columns.
+
+5. What is the difference between arr[0:2] and arr[0:2, :]?
+For this 2D array, both select the first two rows and all columns.
+
+'''
+
+
 # Importing the NumPy library
 import numpy as np
 
