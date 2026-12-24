@@ -1,5 +1,6 @@
 # boolean conditions 
 # lerning git
+#for git fetch
 import numpy as np
 
 arr = np.array([10, 20, 30, 40, 50])
